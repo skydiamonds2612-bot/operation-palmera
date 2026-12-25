@@ -1,19 +1,18 @@
 {
- "version": "2.1.0",
+ "version": "2.2.0",
  "notes": [
-  "Neue Körperphysik: Getroffene fallen echt, rollen Hänge runter und prallen an Wänden ab",
-  "Explosionen werfen Soldaten um, Überlebende stehen wieder auf",
-  "Panzer mit Federung: Nicken beim Bremsen, Schaukeln beim Schuss, Rucken bei Zusammenstößen",
-  "Trümmer prallen an Wänden ab",
-  "Gras und Bäume biegen sich bei Druckwellen",
-  "Fahnen wehen in Landesfarben",
-  "Größere, plastischere Wolken"
+  "Weniger Ruckler in großen Schlachten",
+  "Maus wird wieder richtig gefangen",
+  "Bots schießen nicht mehr durch Wände",
+  "Wiederbeleben: R neben einem gefallenen Kameraden halten",
+  "Bots haben Angst und fliehen vor großer Übermacht",
+  "Liegende Bots springen auf, wenn du ihnen zu nahe kommst"
  ],
  "files": [
   {
    "p": "index.html",
-   "s": 10994113,
-   "h": "6557e79c06a24382775994f87ba99fd7b5927b5af7236bb9a01572f732adde98"
+   "s": 11000467,
+   "h": "72bf1ae9e92077304dec587f4eba6c541e71f02425b53cafd790e19fec470363"
   },
   {
    "p": "tex/bark_c.jpg",
@@ -505,7 +504,7 @@
   {
    "p": "package.json",
    "s": 97,
-   "h": "2f973a3ee3aeeeda420197d49454bca00b184e5614de0065c3c1037c27a38a55"
+   "h": "b71838c78caef6ce34f817199222a366c168b0ca135b8c16641631929c1932ff"
   },
   {
    "p": "res/icon.png",
