@@ -1,17 +1,16 @@
 {
- "version": "1.7.0",
+ "version": "1.8.0",
  "notes": [
-  "Alle Flugzeuge komplett neu gebaut, nach echten Umrissen",
-  "Durchsichtige Kanzeln mit Pilot und Schleudersitz",
-  "Nachbrenner mit echten Flammen",
-  "Eigenes Flugzeug im Flug gestochen scharf, Kamera näher dran",
-  "Neuer Himmel und Dunst am Horizont"
+  "Alle 16 Kriegsschiffe komplett neu gebaut",
+  "Neues Meer mit echten Wellen und Spiegelungen",
+  "Kinoszenen im Flug in Kapitel 9",
+  "Freunde schauen in Zwischenszenen immer richtig"
  ],
  "files": [
   {
    "p": "index.html",
-   "s": 10928416,
-   "h": "ccc5645e3d938646f74a37d058c787a84514c58765da451bf33d0d7dc58b4c07"
+   "s": 10952337,
+   "h": "8c9e17d19483e8cc37820a908bcd4b83be23de4700137b7b1e919182b0136c2b"
   },
   {
    "p": "tex/bark_c.jpg",
@@ -473,7 +472,7 @@
   {
    "p": "package.json",
    "s": 97,
-   "h": "39e38cee501dd651257e35dc55e231148a7fb3e3ad8f1667936dea75afc0899b"
+   "h": "45a1d47a269738148fc4f25f77f68aecd432cfab58a258c0fa30fb46753c13e5"
   },
   {
    "p": "res/icon.png",
