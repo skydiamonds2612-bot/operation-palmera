@@ -1,16 +1,15 @@
 {
- "version": "1.8.0",
+ "version": "1.9.0",
  "notes": [
-  "Alle 16 Kriegsschiffe komplett neu gebaut",
-  "Neues Meer mit echten Wellen und Spiegelungen",
-  "Kinoszenen im Flug in Kapitel 9",
-  "Freunde schauen in Zwischenszenen immer richtig"
+  "Soldaten mit echten Stofffalten, neuen Westen und Landesflaggen",
+  "Eigene neue Texturen für Beton, Putz und Blech",
+  "Verwitterte Hauswände und glatteres Bodenrelief"
  ],
  "files": [
   {
    "p": "index.html",
-   "s": 10952337,
-   "h": "8c9e17d19483e8cc37820a908bcd4b83be23de4700137b7b1e919182b0136c2b"
+   "s": 10957647,
+   "h": "3def5ed2de2754f62717ab49305185a03b14abbffbdcc712295c3e762f2004af"
   },
   {
    "p": "tex/bark_c.jpg",
@@ -71,6 +70,36 @@
    "p": "tex/dirt_r.jpg",
    "s": 591296,
    "h": "0e7e70bf389bb5d63ab8b9ab61e80e55add1d4c41e7d333d4e611b153fb47e9b"
+  },
+  {
+   "p": "tex/e_beton_a.webp",
+   "s": 679526,
+   "h": "40417ca485cfe54ff8cc8cca26278bd10469bd1d91e2a08899d6e5bd275b13b5"
+  },
+  {
+   "p": "tex/e_beton_b.webp",
+   "s": 550450,
+   "h": "e407c4aa5fa2fc7199b0affe4a8edc4ac47de75ae752b5f94047911a87871def"
+  },
+  {
+   "p": "tex/e_blech_a.webp",
+   "s": 562148,
+   "h": "a186fc5a9cc6e114bdff5b676ad5ff4b85eb1c9e23da39beebdd7bd52174e98a"
+  },
+  {
+   "p": "tex/e_blech_b.webp",
+   "s": 160870,
+   "h": "8af2f9b525f82044862a4e5ce33678d8d892e1b254e6a217f68593205db82b83"
+  },
+  {
+   "p": "tex/e_putz_a.webp",
+   "s": 824092,
+   "h": "2464addc26b7fb5618493cd0cc7b37fd7dadbc99041f7d637eeff13b28567302"
+  },
+  {
+   "p": "tex/e_putz_b.webp",
+   "s": 813888,
+   "h": "b2d52dbf6f2add0c2877422fd30f96712d934cc491c1100d8dddcb250c97cdfe"
   },
   {
    "p": "tex/fabric_c.jpg",
@@ -472,7 +501,7 @@
   {
    "p": "package.json",
    "s": 97,
-   "h": "45a1d47a269738148fc4f25f77f68aecd432cfab58a258c0fa30fb46753c13e5"
+   "h": "caccdfd63d5692d7b7d6a4f091bdbdcdf45bede6d02ef9907eea4647f48f7fe0"
   },
   {
    "p": "res/icon.png",
