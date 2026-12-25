@@ -1,18 +1,19 @@
 {
- "version": "2.0.0",
+ "version": "2.1.0",
  "notes": [
-  "Neuer natürlicher Bildfilter, der alte lässt sich in den Einstellungen als „Kräftig“ einschalten",
-  "Weichere Explosionen und weicherer Rauch",
-  "Propeller und Rotoren verwischen jetzt im Flug",
-  "Kotflügel an den Panzern",
-  "Natürlichere Schatten und Mauern",
-  "Glas und Triebwerksflammen auch vor dem Meer sichtbar"
+  "Neue Körperphysik: Getroffene fallen echt, rollen Hänge runter und prallen an Wänden ab",
+  "Explosionen werfen Soldaten um, Überlebende stehen wieder auf",
+  "Panzer mit Federung: Nicken beim Bremsen, Schaukeln beim Schuss, Rucken bei Zusammenstößen",
+  "Trümmer prallen an Wänden ab",
+  "Gras und Bäume biegen sich bei Druckwellen",
+  "Fahnen wehen in Landesfarben",
+  "Größere, plastischere Wolken"
  ],
  "files": [
   {
    "p": "index.html",
-   "s": 10961910,
-   "h": "0f62ed162fcb86618a288a9d8452994cf65ecd3694a98fee1019710f495fe050"
+   "s": 10994113,
+   "h": "6557e79c06a24382775994f87ba99fd7b5927b5af7236bb9a01572f732adde98"
   },
   {
    "p": "tex/bark_c.jpg",
@@ -504,7 +505,7 @@
   {
    "p": "package.json",
    "s": 97,
-   "h": "1f705b63d274679e3afb318a937d67006f3c6c1c59911fe99997ce80beeb56dd"
+   "h": "2f973a3ee3aeeeda420197d49454bca00b184e5614de0065c3c1037c27a38a55"
   },
   {
    "p": "res/icon.png",
