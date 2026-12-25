@@ -1,16 +1,16 @@
 {
- "version": "1.4.0",
+ "version": "1.5.0",
  "notes": [
-  "Neun neue Hauptfiguren mit Mimik, echten Haarsträhnen und eigenen Gesichtern",
-  "Zwischenszenen mit Schnitten, Schulterblicken und Tiefenunschärfe",
-  "Zivilkleidung und neue Bewegungen: sitzen, reden, trinken, knien",
-  "Räume mit besserem Licht"
+  "Alle Bäume neu mit echten Ästen, dazu Birken und Büsche",
+  "Soldaten mit neuen Gesichtern, Helm und Headset sitzen richtig",
+  "Jedes Story-Kapitel beginnt mit einem Kameraflug",
+  "Berlin im Frieden, neues Meer, neuer Regen, Schlamm und Pfützen"
  ],
  "files": [
   {
    "p": "index.html",
-   "s": 10598284,
-   "h": "85277744f9313ee5c49f436c168210e3cf5e909a624960301c02d7905c010c5f"
+   "s": 10870400,
+   "h": "6a344cd584983f42510ce91050e8aba8e6e86835b333522b3f2b9e9a77c8e56a"
   },
   {
    "p": "tex/bark_c.jpg",
@@ -89,63 +89,63 @@
   },
   {
    "p": "tex/face0_c.jpg",
-   "s": 155047,
-   "h": "52c59c906ec64d3a556196b8535dcdc9ea06c05cf797cab90a874c3fa7bb98f5"
+   "s": 142574,
+   "h": "82010a94d2a52af2f81666bf99026369a39f6ee4f1391c041b3339ac0846f1c2"
   },
   {
    "p": "tex/face0_n.jpg",
-   "s": 216408,
-   "h": "8188aed5a782969e1e83e5579cbf2d472e351bf815be9903a2bf3012dbb4306d"
+   "s": 146370,
+   "h": "ae175bf686a0655e711368ad8c1f51a5c4cbae95e2226dbadc4f13e6faa8b6d2"
   },
   {
    "p": "tex/face1_c.jpg",
-   "s": 158502,
-   "h": "187b4f24309f1155ce6e7103d798dd1aa7ca74e26d0b1bf77a9778ed1a2aade2"
+   "s": 180122,
+   "h": "dda99e9ba3da420ebd84572cc9bc87446fb3880a4da7d2512337205493476cbc"
   },
   {
    "p": "tex/face1_n.jpg",
-   "s": 224244,
-   "h": "036fb1307c56ac2a2a25ef7c84a157329a46c99659afdd6e0856214829180870"
+   "s": 186004,
+   "h": "94ace5a03e680aa6ebde39e2c276d05224a87e2028426c90a22f18a23b0765a9"
   },
   {
    "p": "tex/face2_c.jpg",
-   "s": 96119,
-   "h": "a4f8e6c70e7ed14c06e70c83f9156f213938bfd4d896188b1b9f0e8b689bda29"
+   "s": 103820,
+   "h": "43f9eca68545b231e2706eabdd7af59fb3c6b2dfeca95900001c91429d928b46"
   },
   {
    "p": "tex/face2_n.jpg",
-   "s": 166914,
-   "h": "2a58cb28a5a9566a59cfb8d6e20342d24c5c79dd48e8bffdc5a2369d6675c99a"
+   "s": 111851,
+   "h": "23e580c1e13a26838a2c7708a8a24f1af75b8c8faa880ef3406f0aa70649b43a"
   },
   {
    "p": "tex/face3_c.jpg",
-   "s": 114900,
-   "h": "d269b33ccfd18d029e70eed834c8f99ca9f14eaa769b61648ba41f787766020b"
+   "s": 156453,
+   "h": "2fd0616c62f3762742ddb27744d7da3d112d6f31b76face470379e9071b27e2a"
   },
   {
    "p": "tex/face3_n.jpg",
-   "s": 177254,
-   "h": "048ac3d4e7b0bcb6de51eee42e7b6bf9f3c4677b4280286075752fb64a1eacf2"
+   "s": 162731,
+   "h": "09ba0dbb85d1e751ea62979a9bf6ba424ad31773756787972927424b9374115d"
   },
   {
    "p": "tex/face4_c.jpg",
-   "s": 202346,
-   "h": "0cb1f20e927140a2048a03f713b2546eea32329254d7cd33893051d6792bd1f2"
+   "s": 189281,
+   "h": "8e764a99eced5692cae3ab921c40da3d67fb90166de086ead8fa2f49ebfcb218"
   },
   {
    "p": "tex/face4_n.jpg",
-   "s": 294479,
-   "h": "35fa8c141e26bbc806925927cba71058201c4114f01e10c5a391079a5a1ba4dd"
+   "s": 202432,
+   "h": "36595d38936bec235ba178ae0004ff9ac7d627613251fb2f2c36951565fa765b"
   },
   {
    "p": "tex/face5_c.jpg",
-   "s": 156063,
-   "h": "ecac2ae7f68d3a06922c68ad669dc3ba0de179a4297ecb401a5d70e537818f94"
+   "s": 126584,
+   "h": "c40f361e0170d53f87771a4163692ddf5f9486d2e4b5bb87082be13850f664ea"
   },
   {
    "p": "tex/face5_n.jpg",
-   "s": 221242,
-   "h": "1412aaed86c4f2716321de147d989b868479e20a0df09d22ccef92cf3f856e05"
+   "s": 129885,
+   "h": "d7c56c0d678af92b1ca47d6ce1d9585192975249aa9a4b1c3b05a69ecd387b99"
   },
   {
    "p": "tex/floor_c.jpg",
@@ -299,13 +299,13 @@
   },
   {
    "p": "tex/leaf2.webp",
-   "s": 165270,
-   "h": "e366b5675311cf48ac94a854d190c04f744572809536732fb17096d4df8416f5"
+   "s": 157678,
+   "h": "aa596a4992b989a5edb101b2acc7e7748f9ede9bcec37dbb17c1575fea5b083b"
   },
   {
    "p": "tex/leaf2_n.jpg",
-   "s": 230264,
-   "h": "b7252c25139f37a14b4ddd4a7a0e171f25d38974e039ade516b67a3601222b15"
+   "s": 231546,
+   "h": "7c0c04b7658bc48569dda4d9322129ba38a002480b32c32b8bb7775c16627b1f"
   },
   {
    "p": "tex/leather_c.jpg",
@@ -467,7 +467,7 @@
   {
    "p": "package.json",
    "s": 97,
-   "h": "419435611f8e39ec8950d60d8ffac8ea0bf7581a08c6dedc5d205846b21d1758"
+   "h": "c892a7e6f58c1080ea9f599fa0d48251c94f551f9bfdb4ca526b9fb6fe609972"
   },
   {
    "p": "res/icon.png",
