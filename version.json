@@ -1,15 +1,18 @@
 {
- "version": "1.9.0",
+ "version": "2.0.0",
  "notes": [
-  "Soldaten mit echten Stofffalten, neuen Westen und Landesflaggen",
-  "Eigene neue Texturen für Beton, Putz und Blech",
-  "Verwitterte Hauswände und glatteres Bodenrelief"
+  "Neuer natürlicher Bildfilter, der alte lässt sich in den Einstellungen als „Kräftig“ einschalten",
+  "Weichere Explosionen und weicherer Rauch",
+  "Propeller und Rotoren verwischen jetzt im Flug",
+  "Kotflügel an den Panzern",
+  "Natürlichere Schatten und Mauern",
+  "Glas und Triebwerksflammen auch vor dem Meer sichtbar"
  ],
  "files": [
   {
    "p": "index.html",
-   "s": 10957647,
-   "h": "3def5ed2de2754f62717ab49305185a03b14abbffbdcc712295c3e762f2004af"
+   "s": 10961910,
+   "h": "0f62ed162fcb86618a288a9d8452994cf65ecd3694a98fee1019710f495fe050"
   },
   {
    "p": "tex/bark_c.jpg",
@@ -303,8 +306,8 @@
   },
   {
    "p": "tex/helden.bin",
-   "s": 9940682,
-   "h": "170cbf4dbc4eb6936ceef3b885b66f751855c1097f851ad8e65d5f7cd9c8647b"
+   "s": 9940765,
+   "h": "1ae484f45a37a39aca3797b8c785fe09635999846bff076d87a1f1372a6b7620"
   },
   {
    "p": "tex/katze.bin",
@@ -501,7 +504,7 @@
   {
    "p": "package.json",
    "s": 97,
-   "h": "caccdfd63d5692d7b7d6a4f091bdbdcdf45bede6d02ef9907eea4647f48f7fe0"
+   "h": "1f705b63d274679e3afb318a937d67006f3c6c1c59911fe99997ce80beeb56dd"
   },
   {
    "p": "res/icon.png",
