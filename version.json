@@ -1,16 +1,17 @@
 {
- "version": "1.6.0",
+ "version": "1.7.0",
  "notes": [
-  "Zwischenszenen mit neuer Kameraregie und Filmlicht",
-  "Die Katze General hat jetzt echtes Fell",
-  "Neu: Weihnachtsbaum, Klavier, Leitstand mit Countdown und Tareks Zeichnung",
-  "Fehler behoben: schwarzes Bild in Kapitel 6, Schnee im Zimmer, falsch sitzende Brillen und Schals"
+  "Alle Flugzeuge komplett neu gebaut, nach echten Umrissen",
+  "Durchsichtige Kanzeln mit Pilot und Schleudersitz",
+  "Nachbrenner mit echten Flammen",
+  "Eigenes Flugzeug im Flug gestochen scharf, Kamera näher dran",
+  "Neuer Himmel und Dunst am Horizont"
  ],
  "files": [
   {
    "p": "index.html",
-   "s": 10883865,
-   "h": "acafdd3f96131612e70ca19aad0203c7096c9e6067a764b4fce1785ee10a4a10"
+   "s": 10928416,
+   "h": "ccc5645e3d938646f74a37d058c787a84514c58765da451bf33d0d7dc58b4c07"
   },
   {
    "p": "tex/bark_c.jpg",
@@ -472,7 +473,7 @@
   {
    "p": "package.json",
    "s": 97,
-   "h": "cb8a1c63965ef1b06492469a90157751bf366611582bc08271d7f5be36b4d35b"
+   "h": "39e38cee501dd651257e35dc55e231148a7fb3e3ad8f1667936dea75afc0899b"
   },
   {
    "p": "res/icon.png",
