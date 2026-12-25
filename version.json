@@ -1,15 +1,16 @@
 {
- "version": "1.2.0",
+ "version": "1.3.0",
  "notes": [
-  "Kleiner Starter: Die App lädt sich beim ersten Start selbst",
-  "Updates starten das Spiel jetzt richtig neu",
-  "Spielstand wird beim Beenden sicher gespeichert"
+  "Story-Modus mit 12 Kapiteln, Entscheidungen und Zwischenszenen",
+  "Cockpit-Ansicht in Flugzeugen und Hubschraubern (V)",
+  "Du bist Ober-Offizier: Großangriff, Artillerie, Luftangriff und Verstärkung per T",
+  "Räume sind innen trocken, schneefrei und besser beleuchtet"
  ],
  "files": [
   {
    "p": "index.html",
-   "s": 10447167,
-   "h": "f5f82cc4ae9ff01cd5f2553063e368c44231bce7cff003a2b43ed3530533463d"
+   "s": 10575897,
+   "h": "d59d69073c8e2e9b7587f55515750a72d7d960ba075d8a3027810127ea2724b5"
   },
   {
    "p": "tex/bark_c.jpg",
@@ -371,7 +372,7 @@
   {
    "p": "package.json",
    "s": 97,
-   "h": "f98c3760a498cee54aa369ab189400079c30bd2e7e132cc9ad87d70a19a27f6d"
+   "h": "f252210dbb0fe211e4e960c5d1ef9948769c79e38983939ea7ab02b0bebcdb30"
   },
   {
    "p": "res/icon.png",
