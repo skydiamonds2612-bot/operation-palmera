@@ -1,16 +1,16 @@
 {
- "version": "1.5.0",
+ "version": "1.6.0",
  "notes": [
-  "Alle Bäume neu mit echten Ästen, dazu Birken und Büsche",
-  "Soldaten mit neuen Gesichtern, Helm und Headset sitzen richtig",
-  "Jedes Story-Kapitel beginnt mit einem Kameraflug",
-  "Berlin im Frieden, neues Meer, neuer Regen, Schlamm und Pfützen"
+  "Zwischenszenen mit neuer Kameraregie und Filmlicht",
+  "Die Katze General hat jetzt echtes Fell",
+  "Neu: Weihnachtsbaum, Klavier, Leitstand mit Countdown und Tareks Zeichnung",
+  "Fehler behoben: schwarzes Bild in Kapitel 6, Schnee im Zimmer, falsch sitzende Brillen und Schals"
  ],
  "files": [
   {
    "p": "index.html",
-   "s": 10870400,
-   "h": "6a344cd584983f42510ce91050e8aba8e6e86835b333522b3f2b9e9a77c8e56a"
+   "s": 10883865,
+   "h": "acafdd3f96131612e70ca19aad0203c7096c9e6067a764b4fce1785ee10a4a10"
   },
   {
    "p": "tex/bark_c.jpg",
@@ -278,6 +278,11 @@
    "h": "170cbf4dbc4eb6936ceef3b885b66f751855c1097f851ad8e65d5f7cd9c8647b"
   },
   {
+   "p": "tex/katze.bin",
+   "s": 755168,
+   "h": "e3b8d59d93af35e71ed25bb9643a18d0806311601aca62c32a66030766a5a727"
+  },
+  {
    "p": "tex/leaf0.webp",
    "s": 94628,
    "h": "2f910d0fee1b467270e798d7ebcacd8bb268518103c840e41d440c8865dd1e29"
@@ -467,7 +472,7 @@
   {
    "p": "package.json",
    "s": 97,
-   "h": "c892a7e6f58c1080ea9f599fa0d48251c94f551f9bfdb4ca526b9fb6fe609972"
+   "h": "cb8a1c63965ef1b06492469a90157751bf366611582bc08271d7f5be36b4d35b"
   },
   {
    "p": "res/icon.png",
