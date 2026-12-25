@@ -1,16 +1,16 @@
 {
- "version": "1.3.0",
+ "version": "1.4.0",
  "notes": [
-  "Story-Modus mit 12 Kapiteln, Entscheidungen und Zwischenszenen",
-  "Cockpit-Ansicht in Flugzeugen und Hubschraubern (V)",
-  "Du bist Ober-Offizier: Großangriff, Artillerie, Luftangriff und Verstärkung per T",
-  "Räume sind innen trocken, schneefrei und besser beleuchtet"
+  "Neun neue Hauptfiguren mit Mimik, echten Haarsträhnen und eigenen Gesichtern",
+  "Zwischenszenen mit Schnitten, Schulterblicken und Tiefenunschärfe",
+  "Zivilkleidung und neue Bewegungen: sitzen, reden, trinken, knien",
+  "Räume mit besserem Licht"
  ],
  "files": [
   {
    "p": "index.html",
-   "s": 10575897,
-   "h": "d59d69073c8e2e9b7587f55515750a72d7d960ba075d8a3027810127ea2724b5"
+   "s": 10598284,
+   "h": "85277744f9313ee5c49f436c168210e3cf5e909a624960301c02d7905c010c5f"
   },
   {
    "p": "tex/bark_c.jpg",
@@ -181,6 +181,101 @@
    "p": "tex/grass_r.jpg",
    "s": 334373,
    "h": "59e5d81a742094f3dbd227579263f8a025494e0bf1d91e9f3efb2c11e4eb1ce3"
+  },
+  {
+   "p": "tex/held_emil_c.jpg",
+   "s": 318527,
+   "h": "e3c51f2b304e5884e20a63a09f83c2f49cb0ccc333c6bf983a186fc34b36f956"
+  },
+  {
+   "p": "tex/held_emil_n.jpg",
+   "s": 368637,
+   "h": "06a357c29078349ebd85cadae83c05d1eaab1476e200012b046e88a1a46632cf"
+  },
+  {
+   "p": "tex/held_henning_c.jpg",
+   "s": 581082,
+   "h": "27c0b459ad21d9d5169b931ae5f1a6ec2fb1e8925fa22b5adcc0aa645512a846"
+  },
+  {
+   "p": "tex/held_henning_n.jpg",
+   "s": 699357,
+   "h": "8f4d581e0b44e72bd8ef542cc346fbbcda36db85737629e0e4460e20dfd890ca"
+  },
+  {
+   "p": "tex/held_ilja_c.jpg",
+   "s": 380066,
+   "h": "ff5a0bc52cec6768b29f60e093261314a426247f4cb2e76c0e889d4c57e3ea61"
+  },
+  {
+   "p": "tex/held_ilja_n.jpg",
+   "s": 437507,
+   "h": "054fde2c0084753aaa1119f783efac6f8099cc0d080802771135680b78de62e8"
+  },
+  {
+   "p": "tex/held_karsak_c.jpg",
+   "s": 523779,
+   "h": "1a9fe61fce2efec4392a2536a269898984e7a70717414cb41052aa6324080662"
+  },
+  {
+   "p": "tex/held_karsak_n.jpg",
+   "s": 641078,
+   "h": "dd494d9e03c9a71936425dc6efe2cdf5f49093d703b4fd62d9fe88deb596ca0d"
+  },
+  {
+   "p": "tex/held_keks_c.jpg",
+   "s": 565008,
+   "h": "dde749c2b0e6d2a1154c1785552c6e081ab2cc45677e916c4ab37b92aed6bcb1"
+  },
+  {
+   "p": "tex/held_keks_n.jpg",
+   "s": 640451,
+   "h": "f598a171f9a15b1eb30d4abf5b919ca805b57e1194242fc75ba2c131faa96b12"
+  },
+  {
+   "p": "tex/held_luka_c.jpg",
+   "s": 527401,
+   "h": "9fcdc2d76e3b960e3b3e467a583bec71d41bb56578add6399b7df5a1703821fd"
+  },
+  {
+   "p": "tex/held_luka_n.jpg",
+   "s": 612898,
+   "h": "d8b8ba57bba8cbbaabe9ceafd6b47914ee70f58c6e1a34f6f319e7223bc76953"
+  },
+  {
+   "p": "tex/held_marta_c.jpg",
+   "s": 388457,
+   "h": "9bd8f7cb267716cc97807e68bf9ead2705f6f2ee28473bfea7effbe34c6ce4d6"
+  },
+  {
+   "p": "tex/held_marta_n.jpg",
+   "s": 464491,
+   "h": "2c1573eef63aa341b06cd4d71c60afc8bd7a859d5912eacbe4df9120543a241f"
+  },
+  {
+   "p": "tex/held_mila_c.jpg",
+   "s": 512839,
+   "h": "28f32370b548444fc37b3f96b9d08eb33e9b209f3d0e61aa62d16ea1553afd8b"
+  },
+  {
+   "p": "tex/held_mila_n.jpg",
+   "s": 637188,
+   "h": "f813e87d6843eb015f6209e6053a937a582de9a3fa4eccf411520b0cff603a71"
+  },
+  {
+   "p": "tex/held_tarek_c.jpg",
+   "s": 716129,
+   "h": "8221610420451ce1a154c0ee65140e84e2675e4976d3d09012b992a80bd6e4ba"
+  },
+  {
+   "p": "tex/held_tarek_n.jpg",
+   "s": 793884,
+   "h": "6872aba5f3cd31b710c8be3ceeccea0f9258c4cb254a5f3b4edce04e497f8d94"
+  },
+  {
+   "p": "tex/helden.bin",
+   "s": 9940682,
+   "h": "170cbf4dbc4eb6936ceef3b885b66f751855c1097f851ad8e65d5f7cd9c8647b"
   },
   {
    "p": "tex/leaf0.webp",
@@ -372,7 +467,7 @@
   {
    "p": "package.json",
    "s": 97,
-   "h": "f252210dbb0fe211e4e960c5d1ef9948769c79e38983939ea7ab02b0bebcdb30"
+   "h": "419435611f8e39ec8950d60d8ffac8ea0bf7581a08c6dedc5d205846b21d1758"
   },
   {
    "p": "res/icon.png",
