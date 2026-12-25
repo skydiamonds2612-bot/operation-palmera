@@ -1,0 +1,350 @@
+{
+ "version": "1.1.0",
+ "notes": [
+  "Neue Häuser mit Möbeln und Treppen",
+  "Türen eintreten mit E",
+  "Battle Rating automatisch, Baum der Reihe nach"
+ ],
+ "files": [
+  {
+   "p": "index.html",
+   "s": 10447167,
+   "h": "ee4d626a52238dc0c8ba45a18ece44cb495be4e59c82e9106690d1e5f02c9c12"
+  },
+  {
+   "p": "tex/bark_c.jpg",
+   "s": 965427,
+   "h": "c73576d356b7da75b00e82c424cd5d1f40ad6eddac3a2e696082375676585512"
+  },
+  {
+   "p": "tex/bark_n.jpg",
+   "s": 580024,
+   "h": "c42fdfcf69059874dcb746d5ca10fc2b1c8ff4d95068471e00f63505b95d98ec"
+  },
+  {
+   "p": "tex/bark_r.jpg",
+   "s": 412775,
+   "h": "7fbc5c12d6ec8a35d83a98ef918b60384d330c0dadba6bf8ac8dc2b61738f9e9"
+  },
+  {
+   "p": "tex/brick_c.jpg",
+   "s": 66125,
+   "h": "802f44eff9db63df28d0ee9e082d366a13fc896dca1d0131dce4b9d3dee02b5e"
+  },
+  {
+   "p": "tex/brick_n.jpg",
+   "s": 120350,
+   "h": "6f38aa4ad812c1e454e554e931e739b0bf8310f7beea2538a7b1d4bae60108fa"
+  },
+  {
+   "p": "tex/brick_r.jpg",
+   "s": 67408,
+   "h": "bb687dcc7ae36b87794e3ca54466d988ad034efb94248d5f2dd29dea20661dbf"
+  },
+  {
+   "p": "tex/concrete_c.jpg",
+   "s": 20018,
+   "h": "60bc8e309f8783378a06aad2ac9d4592473b6f5295ffcc9ac48a9435d0521baf"
+  },
+  {
+   "p": "tex/concrete_n.jpg",
+   "s": 31649,
+   "h": "10e51bd7841258f17aa4f2022c8cf7d791282af15458221a8c48c70d11ea3630"
+  },
+  {
+   "p": "tex/concrete_r.jpg",
+   "s": 16038,
+   "h": "55daf84158f8e3fbbde6ee3e902e3e939160c155153004a504758619f239de1b"
+  },
+  {
+   "p": "tex/dirt_c.jpg",
+   "s": 1528072,
+   "h": "8db7e61706c57dc1b5f3b58e9d21a572104808dc56204b56ec64ddac45f33117"
+  },
+  {
+   "p": "tex/dirt_n.jpg",
+   "s": 991511,
+   "h": "87332c4c0124664a9799dd1561ceaee724cce14581a3035873ece801af1e6748"
+  },
+  {
+   "p": "tex/dirt_r.jpg",
+   "s": 591296,
+   "h": "0e7e70bf389bb5d63ab8b9ab61e80e55add1d4c41e7d333d4e611b153fb47e9b"
+  },
+  {
+   "p": "tex/fabric_c.jpg",
+   "s": 18700,
+   "h": "7cd5f043fc315f4e23f6ef83de385db741833ddcacf96147dedbad055e9ad233"
+  },
+  {
+   "p": "tex/fabric_n.jpg",
+   "s": 30224,
+   "h": "8f380d7b373c14533a38ae71b032e658d406635b6bd3687bfd77d0213420c22f"
+  },
+  {
+   "p": "tex/fabric_r.jpg",
+   "s": 50401,
+   "h": "058efa3dc01fe72fad59d3511129981672d083ef4b01b55dcd84eb3e7afcec30"
+  },
+  {
+   "p": "tex/face0_c.jpg",
+   "s": 155047,
+   "h": "52c59c906ec64d3a556196b8535dcdc9ea06c05cf797cab90a874c3fa7bb98f5"
+  },
+  {
+   "p": "tex/face0_n.jpg",
+   "s": 216408,
+   "h": "8188aed5a782969e1e83e5579cbf2d472e351bf815be9903a2bf3012dbb4306d"
+  },
+  {
+   "p": "tex/face1_c.jpg",
+   "s": 158502,
+   "h": "187b4f24309f1155ce6e7103d798dd1aa7ca74e26d0b1bf77a9778ed1a2aade2"
+  },
+  {
+   "p": "tex/face1_n.jpg",
+   "s": 224244,
+   "h": "036fb1307c56ac2a2a25ef7c84a157329a46c99659afdd6e0856214829180870"
+  },
+  {
+   "p": "tex/face2_c.jpg",
+   "s": 96119,
+   "h": "a4f8e6c70e7ed14c06e70c83f9156f213938bfd4d896188b1b9f0e8b689bda29"
+  },
+  {
+   "p": "tex/face2_n.jpg",
+   "s": 166914,
+   "h": "2a58cb28a5a9566a59cfb8d6e20342d24c5c79dd48e8bffdc5a2369d6675c99a"
+  },
+  {
+   "p": "tex/face3_c.jpg",
+   "s": 114900,
+   "h": "d269b33ccfd18d029e70eed834c8f99ca9f14eaa769b61648ba41f787766020b"
+  },
+  {
+   "p": "tex/face3_n.jpg",
+   "s": 177254,
+   "h": "048ac3d4e7b0bcb6de51eee42e7b6bf9f3c4677b4280286075752fb64a1eacf2"
+  },
+  {
+   "p": "tex/face4_c.jpg",
+   "s": 202346,
+   "h": "0cb1f20e927140a2048a03f713b2546eea32329254d7cd33893051d6792bd1f2"
+  },
+  {
+   "p": "tex/face4_n.jpg",
+   "s": 294479,
+   "h": "35fa8c141e26bbc806925927cba71058201c4114f01e10c5a391079a5a1ba4dd"
+  },
+  {
+   "p": "tex/face5_c.jpg",
+   "s": 156063,
+   "h": "ecac2ae7f68d3a06922c68ad669dc3ba0de179a4297ecb401a5d70e537818f94"
+  },
+  {
+   "p": "tex/face5_n.jpg",
+   "s": 221242,
+   "h": "1412aaed86c4f2716321de147d989b868479e20a0df09d22ccef92cf3f856e05"
+  },
+  {
+   "p": "tex/floor_c.jpg",
+   "s": 197462,
+   "h": "65a45612db254464b651909b63d460d3a2220299fb586bdf3cb070b54e92213a"
+  },
+  {
+   "p": "tex/floor_n.jpg",
+   "s": 270829,
+   "h": "177663c2cc6d5e73c196f8bac2cf71f620940eaf52432cd39ad4aa892a7f507a"
+  },
+  {
+   "p": "tex/floor_r.jpg",
+   "s": 116954,
+   "h": "4c999ff156aa31c229f5ec11c933748792c8d373167de8e3f772a10e2f9f832c"
+  },
+  {
+   "p": "tex/gear_n.jpg",
+   "s": 831245,
+   "h": "204a3060b1756a011e55ac883b65cd2a993a5dfb68f586c5c42fbc3d3fe384c7"
+  },
+  {
+   "p": "tex/grass_c.jpg",
+   "s": 942102,
+   "h": "f40957343bdfa6f8c478839f327ccda75e50d69cb677b2233e527591f7b6fa9d"
+  },
+  {
+   "p": "tex/grass_n.jpg",
+   "s": 548677,
+   "h": "5d95b950b1c5846999103be105c57b6f99c4d4264d3cbdc7d8ebeaeb9731f4e5"
+  },
+  {
+   "p": "tex/grass_r.jpg",
+   "s": 334373,
+   "h": "59e5d81a742094f3dbd227579263f8a025494e0bf1d91e9f3efb2c11e4eb1ce3"
+  },
+  {
+   "p": "tex/leaf0.webp",
+   "s": 94628,
+   "h": "2f910d0fee1b467270e798d7ebcacd8bb268518103c840e41d440c8865dd1e29"
+  },
+  {
+   "p": "tex/leaf0_n.jpg",
+   "s": 177033,
+   "h": "238fe23ba1286de194d921e65bb78565b9ec8b8cdc3617a89bf108db7ec298a3"
+  },
+  {
+   "p": "tex/leaf1.webp",
+   "s": 195344,
+   "h": "d5d8465ced3fdb6a293f6a63672e7fa7b152f7e0fe4fbc53fc9d6471f0877fdb"
+  },
+  {
+   "p": "tex/leaf1_n.jpg",
+   "s": 144475,
+   "h": "b1b76da6df09e3693cfbc1b6aafe68fa9b45e9aab8e79402aae5fad1105ec793"
+  },
+  {
+   "p": "tex/leaf2.webp",
+   "s": 165270,
+   "h": "e366b5675311cf48ac94a854d190c04f744572809536732fb17096d4df8416f5"
+  },
+  {
+   "p": "tex/leaf2_n.jpg",
+   "s": 230264,
+   "h": "b7252c25139f37a14b4ddd4a7a0e171f25d38974e039ade516b67a3601222b15"
+  },
+  {
+   "p": "tex/leather_c.jpg",
+   "s": 37978,
+   "h": "35e5cc49d9d70b09ac2784df244ede6e6f7b10654643ca69c0f91fd0b40c4dba"
+  },
+  {
+   "p": "tex/leather_n.jpg",
+   "s": 76265,
+   "h": "99c97cf5a85fe5bd2f7622e607956655684e6c73c71fea03aba010b60d192515"
+  },
+  {
+   "p": "tex/leather_r.jpg",
+   "s": 96131,
+   "h": "93bc6c3465b5daca8b5fc0c16b92e814cd66b793387c290a600ae1225d721531"
+  },
+  {
+   "p": "tex/metal_c.jpg",
+   "s": 111686,
+   "h": "62b75ffa2561567bfdf3b5f481b6bcecd94963c436422cbe3098b6b71d2a92a0"
+  },
+  {
+   "p": "tex/metal_n.jpg",
+   "s": 268528,
+   "h": "dab813a0c12dfe6b6de9d1f2e1b2d2800250e60dac30cc42eccfccd8096b8c46"
+  },
+  {
+   "p": "tex/metal_r.jpg",
+   "s": 142105,
+   "h": "42242c4e240aef17ee37f94121a136e25f31acfaf0461c71f456826cfa0a4068"
+  },
+  {
+   "p": "tex/moss_c.jpg",
+   "s": 1321076,
+   "h": "4da9f66b1c66c24d619a958e82ea3ccd44ea1aa3885a0f9ac33b882a415356cf"
+  },
+  {
+   "p": "tex/moss_n.jpg",
+   "s": 419098,
+   "h": "bbfcc450892c2c37a6beef3911092e6bb61ef7d58a044d059444f81d9ae11738"
+  },
+  {
+   "p": "tex/moss_r.jpg",
+   "s": 212777,
+   "h": "ba9c3ee952c307e6abd1db3f7f1c309c0485734a64834e3b4e64b58cfa78386e"
+  },
+  {
+   "p": "tex/planks_c.jpg",
+   "s": 593604,
+   "h": "23374162586398df343733e3180bf2051fd2a7f3bfcaabdf8bfccff400186041"
+  },
+  {
+   "p": "tex/planks_n.jpg",
+   "s": 377175,
+   "h": "6df90553449fd55b27d1b021a285ef3fdafe75b0998a0384baaabf060e431d50"
+  },
+  {
+   "p": "tex/planks_r.jpg",
+   "s": 96946,
+   "h": "ce8f7feb8dc5950b03eb3e15f4424e16c92680ade4b4b2555f1f22e8596cd691"
+  },
+  {
+   "p": "tex/plaster_c.jpg",
+   "s": 6729,
+   "h": "f309211d29b946525d09935adf47852a76dae37f288e83fd0ec65d485aa9f78f"
+  },
+  {
+   "p": "tex/plaster_n.jpg",
+   "s": 42174,
+   "h": "c3ae8c683f7bf1baa079e98fba8fb8da7b00da40ec361ec8b5c5d6da4ddc45ac"
+  },
+  {
+   "p": "tex/plaster_r.jpg",
+   "s": 12500,
+   "h": "b0d5ba46b970e7ec982e557a1b5465aaa0418cbdaa83ab3c7901965229bb6e8b"
+  },
+  {
+   "p": "tex/rock_c.jpg",
+   "s": 1140522,
+   "h": "44541b3078153a715059c2f80e85bebd9bc2eed8122e30b0fa258a2af7e63674"
+  },
+  {
+   "p": "tex/rock_n.jpg",
+   "s": 371028,
+   "h": "44717f7c3b6d95f3f95d0f1e2b763af53505931ceb7b8fb7baa59f125a0a60f6"
+  },
+  {
+   "p": "tex/rock_r.jpg",
+   "s": 229744,
+   "h": "de48405c81ca7fb551b23182ecc79824aea6ed13241fe5d3a5d0d3ea3c7eb941"
+  },
+  {
+   "p": "tex/snow_c.jpg",
+   "s": 51941,
+   "h": "1b8d5d75f3e0f919b8d6dcbe6a62f411ca8e56a31b337d049e829dbdedea1b04"
+  },
+  {
+   "p": "tex/snow_n.jpg",
+   "s": 224072,
+   "h": "28e15a25d9267df95b5534ac1e32c4ac614f0353ffa362b12b877e28a1eff070"
+  },
+  {
+   "p": "tex/snow_r.jpg",
+   "s": 174562,
+   "h": "a0018f57b7e4d81739ed3aebde4101054a8831c3ad976c19d3af5112257920c9"
+  },
+  {
+   "p": "tex/stone_c.jpg",
+   "s": 1098188,
+   "h": "4171c6aea45bd8d840ee88faca69fe051e4b42ca6334994a5653457311b6e406"
+  },
+  {
+   "p": "tex/stone_n.jpg",
+   "s": 637479,
+   "h": "ccd9b23c9615aa023e2fa7f65b86f6442ea2adb1d9cbab49e599fe94cbf15c9a"
+  },
+  {
+   "p": "tex/stone_r.jpg",
+   "s": 390503,
+   "h": "3c1b89d97da97f4b9f379fa86a9856d77df8ffd5be546d84dd8d5cd0f0ef92c0"
+  },
+  {
+   "p": "tex/wall_c.jpg",
+   "s": 20211,
+   "h": "435ed9f4bc96b70fec661c772c8d520ea9df8639568c1dbd65a615cafefc1bb5"
+  },
+  {
+   "p": "tex/wall_n.jpg",
+   "s": 21029,
+   "h": "e78d5ad49baec4c740ba3aa80270f606ddc66b864b11e98f08102d2e93c1ce8a"
+  },
+  {
+   "p": "tex/wall_r.jpg",
+   "s": 14747,
+   "h": "02100f15cc4f7efc45bcfe57438529b0ce7b71bc8d2a257a2a50a7bd7cb44a90"
+  }
+ ]
+}
