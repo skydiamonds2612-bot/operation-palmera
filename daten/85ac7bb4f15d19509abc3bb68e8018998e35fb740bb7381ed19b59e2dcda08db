@@ -1,0 +1,36 @@
+// Operation Palmera als eigenes Programm: eigenes Fenster, Vollbild, starke Grafikkarte, Updates beim Start
+const { app, BrowserWindow, protocol, Menu, ipcMain, shell } = require('electron'); const path = require('path'), fs = require('fs'); const { Updater, cmp } = require('./updater.js');
+const FEED0 = 'https://raw.githubusercontent.com/skydiamonds2612-bot/operation-palmera/main/', PAGE = 'https://github.com/skydiamonds2612-bot/operation-palmera/releases';
+const arg = k => { const a = process.argv.find(x => x.startsWith('--' + k + '=')); return a ? a.slice(k.length + 3) : null; }, FEED = !app.isPackaged && arg('feed') || FEED0; if (!app.isPackaged && arg('daten')) app.setPath('userData', arg('daten'));
+app.setAppUserModelId('de.operationpalmera.spiel'); const ICO = path.join(__dirname, 'res', 'icon.ico');
+app.commandLine.appendSwitch('force_high_performance_gpu'); app.commandLine.appendSwitch('ignore-gpu-blocklist'); app.commandLine.appendSwitch('disable-renderer-backgrounding');
+protocol.registerSchemesAsPrivileged([{ scheme: 'spiel', privileges: { standard: true, secure: true, supportFetchAPI: true, stream: true } }]);
+const MIME = { html: 'text/html; charset=utf-8', jpg: 'image/jpeg', webp: 'image/webp', png: 'image/png', json: 'application/json' }; let win = null, up = null, U = null;
+const lock = w => { w.webContents.setWindowOpenHandler(() => ({ action: 'deny' })); w.webContents.on('will-navigate', e => e.preventDefault()); };
+function game() {
+  U.starting(); win = new BrowserWindow({ width: 1600, height: 900, minWidth: 960, minHeight: 540, fullscreen: !process.argv.includes('--fenster'), show: false, backgroundColor: '#10120e', title: 'Operation Palmera', icon: ICO, autoHideMenuBar: true, webPreferences: { contextIsolation: true, sandbox: true, nodeIntegration: false, backgroundThrottling: false, spellcheck: false } });
+  win.once('ready-to-show', () => { win.show(); win.focus(); if (up) { up.destroy(); up = null; } }); lock(win);
+  win.webContents.session.setPermissionRequestHandler((w, p, cb) => cb(['pointerLock', 'fullscreen'].includes(p)));
+  win.webContents.on('before-input-event', (e, i) => { if (i.type === 'keyDown' && i.key === 'F11') { win.setFullScreen(!win.isFullScreen()); e.preventDefault(); } });
+  win.webContents.on('did-finish-load', async () => { try { if (await win.webContents.executeJavaScript("typeof window.__G==='object'&&!!document.getElementById('play')")) U.started(); } catch (e) { } });
+  win.webContents.on('render-process-gone', () => { if (win) win.reload(); }); // Spielstand sicher auf die Platte schreiben, bevor das Fenster zugeht
+  const ses = win.webContents.session, w0 = win, fl = setInterval(() => ses.flushStorageData(), 8000); let zu = false; win.on('close', e => { if (zu) return; e.preventDefault(); zu = true; ses.flushStorageData(); setTimeout(() => { ses.flushStorageData(); setTimeout(() => { if (!w0.isDestroyed()) { w0.hide(); w0.close(); } setTimeout(() => app.exit(0), 1500); }, 350); }, 350); });
+  win.on('closed', () => { clearInterval(fl); win = null; }); win.loadURL('spiel://palmera/index.html');
+}
+async function start() {
+  up = new BrowserWindow({ width: 720, height: 440, frame: false, resizable: false, show: false, backgroundColor: '#10120e', title: 'Operation Palmera', icon: ICO, webPreferences: { preload: path.join(__dirname, 'preload.js'), contextIsolation: true, sandbox: true, nodeIntegration: false } }); lock(up); up.on('closed', () => { up = null; }); await up.loadFile('update.html'); if (!up) return; up.show(); const say = (k, v) => up && !up.isDestroyed() && up.webContents.send('stand', k, v);
+  const u = await U.check(); if (!up) return app.quit(); if (!u) { if (U.cur) return game(); say('fehlt', {}); ipcMain.removeAllListeners('ja'); ipcMain.once('ja', () => { up.destroy(); start(); }); ipcMain.once('nein', () => app.quit()); return; }
+  if (u.m.app && cmp(u.m.app, app.getVersion()) > 0) { say('app', { version: u.m.version }); ipcMain.once('ja', () => { shell.openExternal(PAGE); }); ipcMain.once('nein', game); return; }
+  say('neu', { alt: U.cur ? U.cur.version : null, version: u.m.version, bytes: u.bytes, notes: (u.m.notes || []).slice(0, 8).map(String) }); let busy = false;
+  ipcMain.on('nein', () => { if (busy) return; busy = true; if (U.cur) game(); else app.quit(); });
+  ipcMain.on('ja', async () => { if (busy) return; busy = true; let t = 0; try { say('lade', { a: 0, b: u.bytes }); await U.download(u, (a, b) => { const n = Date.now(); if (n - t > 60 || a >= b) { t = n; say('lade', { a, b }); if (up) up.setProgressBar(b ? a / b : 1); } }); if (!up) return; up.setProgressBar(-1); say('fertig', { version: u.m.version }); setTimeout(() => { if (__dirname.includes('.asar')) return game(); app.relaunch(); app.exit(0); }, 1100); } catch (e) { busy = false; if (up) up.setProgressBar(-1); say('fehler', { text: String(e && e.message || e).slice(0, 140) }); } });
+}
+if (!app.requestSingleInstanceLock()) app.quit(); else {
+  app.on('second-instance', () => { const w = win || up; if (w) { if (w.isMinimized()) w.restore(); w.focus(); } });
+  app.whenReady().then(() => {
+    U = new Updater(FEED, path.join(__dirname, 'game'), path.join(app.getPath('userData'), 'spiel')); Menu.setApplicationMenu(null);
+    protocol.handle('spiel', async q => { let p; try { p = decodeURIComponent(new URL(q.url).pathname).slice(1); } catch (e) { return new Response('', { status: 400 }); } if (p === '__ende') { setTimeout(() => win && win.close(), 50); return new Response('ok'); } const f = U.resolve(p); if (!f) return new Response('', { status: 404 }); try { return new Response(await fs.promises.readFile(f), { headers: { 'Content-Type': MIME[p.split('.').pop()] || 'application/octet-stream', 'Cache-Control': 'no-store' } }); } catch (e) { return new Response('', { status: 404 }); } });
+    start();
+  });
+  app.on('window-all-closed', () => app.quit());
+}

@@ -1,15 +1,15 @@
 {
- "version": "1.1.0",
+ "version": "1.2.0",
  "notes": [
-  "Neue Häuser mit Möbeln und Treppen",
-  "Türen eintreten mit E",
-  "Battle Rating automatisch, Baum der Reihe nach"
+  "Kleiner Starter: Die App lädt sich beim ersten Start selbst",
+  "Updates starten das Spiel jetzt richtig neu",
+  "Spielstand wird beim Beenden sicher gespeichert"
  ],
  "files": [
   {
    "p": "index.html",
    "s": 10447167,
-   "h": "ee4d626a52238dc0c8ba45a18ece44cb495be4e59c82e9106690d1e5f02c9c12"
+   "h": "f5f82cc4ae9ff01cd5f2553063e368c44231bce7cff003a2b43ed3530533463d"
   },
   {
    "p": "tex/bark_c.jpg",
@@ -346,5 +346,48 @@
    "s": 14747,
    "h": "02100f15cc4f7efc45bcfe57438529b0ce7b71bc8d2a257a2a50a7bd7cb44a90"
   }
- ]
+ ],
+ "shell": [
+  {
+   "p": "main.js",
+   "s": 5901,
+   "h": "85ac7bb4f15d19509abc3bb68e8018998e35fb740bb7381ed19b59e2dcda08db"
+  },
+  {
+   "p": "updater.js",
+   "s": 5880,
+   "h": "7812e49fd678ea512496d65ca421c423d5c4475560151ba71da15e3e1e03bfa9"
+  },
+  {
+   "p": "preload.js",
+   "s": 231,
+   "h": "22ea3c2221d8e2f3762c6ed2daee96eff08a102c25525518e232a106f2be941a"
+  },
+  {
+   "p": "update.html",
+   "s": 3410,
+   "h": "85ac93e850e7c43ca09c7ef3431553eec8a3afe27f3ae63c3ba5322dbf6abd1c"
+  },
+  {
+   "p": "package.json",
+   "s": 97,
+   "h": "f98c3760a498cee54aa369ab189400079c30bd2e7e132cc9ad87d70a19a27f6d"
+  },
+  {
+   "p": "res/icon.png",
+   "s": 67893,
+   "h": "87278c2f00289f3cfefb5fe9043ae8f5d5fa8d149656b8585918373a71366a1e"
+  },
+  {
+   "p": "res/icon.ico",
+   "s": 73797,
+   "h": "822162b1246d930eee449272ec3e34bcfb5f1c6a2c852c78ece86ac257741bb3"
+  }
+ ],
+ "laufzeit": {
+  "v": "45.8.2",
+  "url": "https://github.com/electron/electron/releases/download/v45.8.2/electron-v45.8.2-win32-x64.zip",
+  "h": "995589212d0daceb6e37e828dcc565765c343aba9bf2b7acbc4f912c8b1be3b3",
+  "s": 158598101
+ }
 }

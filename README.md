@@ -2,9 +2,9 @@
 
 Kriegsspiel für Windows mit Infanterie, Panzern, Flugzeugen und Schiffen auf zehn Karten.
 
-## Herunterladen
+## Installieren
 
-Die aktuelle `Operation Palmera.exe` gibt es unter [Releases](https://github.com/skydiamonds2612-bot/operation-palmera/releases/latest). Herunterladen, doppelklicken, spielen.
+Die kleine `Operation Palmera.exe` starten. Sie lädt beim ersten Mal das Spiel herunter (etwa 190 MB) und startet es danach direkt. Gebraucht werden Windows 10 oder 11 (64 Bit) und etwa 900 MB freier Speicher.
 
 ## Updates
 

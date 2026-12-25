@@ -1,0 +1,1 @@
+const { contextBridge, ipcRenderer } = require('electron'); contextBridge.exposeInMainWorld('up', { ja: () => ipcRenderer.send('ja'), nein: () => ipcRenderer.send('nein'), an: f => ipcRenderer.on('stand', (e, k, v) => f(k, v)) });
